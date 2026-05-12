@@ -1,6 +1,7 @@
 import numpy as np
 import matplotlib.pyplot as plt  # <--- Nueva biblioteca para gráficas
 
+print ("es para subier mi rama")
 print("=" * 50)
 print("RED NEURONAL: CELSIUS A FAHRENHEIT")
 print("=" * 50)
